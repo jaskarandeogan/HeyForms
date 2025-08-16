@@ -1,0 +1,8 @@
+packages:
+  - 'packages/server'
+  - 'packages/webapp'
+  - 'packages/form-renderer'
+  - 'packages/embed'
+  - 'packages/utils'
+  - 'packages/shared-types-enums'
+  - 'packages/answer-utils'

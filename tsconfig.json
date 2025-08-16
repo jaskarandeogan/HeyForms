@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "include": [
+    "packages/webapp/src/**/*"
+  ],
+  "references": [
+    { "path": "./packages/webapp" },
+    { "path": "./packages/server" },
+    { "path": "./packages/form-renderer" },
+    { "path": "./packages/embed" },
+    { "path": "./packages/utils" },
+    { "path": "./packages/answer-utils" },
+    { "path": "./packages/shared-types-enums" }
+  ]
+}
